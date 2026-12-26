@@ -6,7 +6,24 @@
 
 I bring an enterprise IT, infrastructure and identity management background to AI solutions engineering. My focus is turning business requirements into secure, useful technical solutions, with clearly defined access boundaries, testing and operational ownership.
 
-## Selected projects
+## Professional engineering experience
+
+[Explore ten individual enterprise project case studies](PROFESSIONAL_PROJECTS.md), covering the work behind my AI and automation experience. These are generalized, private portfolio drafts with no employer materials or confidential details.
+
+| Initiative | Engineering focus | Evidence status |
+| --- | --- | --- |
+| Manufacturing intelligence assistant | Governed read-only AI and operational analytics | Working application; advanced planning in validation |
+| Enterprise operations command center | Operational dashboards and API integration | Operational; refresh improvements in progress |
+| Employee lifecycle automation | Identity, workflow and auditability | Onboarding developed; offboarding held |
+| Digital work instructions | Web-based document delivery and controlled updates | Application exists; enhancements in staging |
+| Secure multi-agent development studio | Agent orchestration and human reviews | Local mock staging validated |
+| AI governance and enablement | Employee training, responsible adoption and intake | Materials developed; publisher in qualification |
+| AI adoption analytics | Message metrics and verified data collection | Source validation; live ingestion separate |
+| IT knowledge and support automation | Access-aware retrieval and least privilege | Isolated tests; sync validation pending |
+| Enterprise infrastructure modernization | Migration, recovery and application availability | Four routes verified; scheduler acceptance separate |
+| Service health and status visibility | Reliable telemetry and evidence-aware monitoring | Draft and synthetic tests; live sources pending |
+
+## Independent technical demonstrations
 
 | Project | Focus | Portfolio status |
 | --- | --- | --- |
