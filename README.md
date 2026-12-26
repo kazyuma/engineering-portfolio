@@ -1,5 +1,7 @@
 # Andrew VanArman | Engineering Portfolio
 
+![Andrew VanArman — Enterprise AI & Automation](portfolio-banner.svg)
+
 **IT Operations Engineer · Enterprise AI & Automation · Secure AI Systems**
 
 I bring an enterprise IT, infrastructure and identity management background to AI solutions engineering. My focus is turning business requirements into secure, useful technical solutions, with clearly defined access boundaries, testing and operational ownership.

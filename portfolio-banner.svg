@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Andrew VanArman — Enterprise AI &amp; Automation</title>
+  <desc id="desc">A professional navy and slate portfolio header highlighting secure AI systems, governance, and integration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101d35"/>
+      <stop offset="1" stop-color="#22394d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop stop-color="#69c1c9"/>
+      <stop offset="1" stop-color="#91a9c2"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect x="63" y="55" width="5" height="192" rx="2.5" fill="url(#accent)"/>
+  <g fill="none" stroke="#96b5c7" stroke-width="1.5" opacity=".22">
+    <path d="M845 38h139l85 53v105l-85 53H845l-73-77V111z"/>
+    <path d="M984 38v84l85 47m-85-47-92 50v77M845 38l47 118m-47 93 47-77m177 24-85 53"/>
+    <path d="M1069 91h89m-89 105h89M772 111h-32m32 61h-32"/>
+  </g>
+  <g fill="#91cbd1" opacity=".64">
+    <circle cx="845" cy="38" r="3.5"/><circle cx="984" cy="38" r="3.5"/>
+    <circle cx="1069" cy="91" r="3.5"/><circle cx="984" cy="122" r="4"/>
+    <circle cx="892" cy="172" r="4"/><circle cx="1069" cy="196" r="3.5"/>
+    <circle cx="984" cy="249" r="3.5"/><circle cx="845" cy="249" r="3.5"/>
+  </g>
+  <g font-family="Inter, Segoe UI, DejaVu Sans, sans-serif">
+    <text x="91" y="84" fill="#9fdfe1" font-size="18" font-weight="700" letter-spacing="2.4">ENGINEERING PORTFOLIO</text>
+    <text x="87" y="151" fill="#f4f7fa" font-size="57" font-weight="700" letter-spacing="-1.5">Andrew VanArman</text>
+    <text x="91" y="193" fill="#dbe8ef" font-size="29" font-weight="500">Enterprise AI &amp; Automation</text>
+    <text x="91" y="237" fill="#aebfd0" font-size="19" letter-spacing=".2">SECURE AI SYSTEMS  ·  GOVERNANCE  ·  CLOUD &amp; INTEGRATION</text>
+  </g>
+</svg>
