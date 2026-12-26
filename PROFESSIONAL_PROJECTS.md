@@ -1,6 +1,6 @@
 # Selected professional engineering projects
 
-These are generalized descriptions of professional initiatives I have helped lead or develop in enterprise manufacturing IT. They communicate the problems, engineering decisions and applicable skills without disclosing employer-specific implementation, source code, business data, internal names, infrastructure, access details or metrics. This collection is a private portfolio draft; employer-specific detail and public release require appropriate clearance. Status reflects evidence available at the time of preparation, not a claim that every feature is deployed.
+These are generalized descriptions of professional initiatives I have helped lead or develop in enterprise manufacturing IT. They communicate the problems, engineering decisions and applicable skills without disclosing employer-specific implementation, source code, business data, internal names, infrastructure, access details or metrics. These sanitized summaries are approved for public portfolio presentation; employer-specific implementation details remain excluded. Status reflects evidence available at the time of preparation, not a claim that every feature is deployed.
 
 ## 1. Manufacturing intelligence assistant
 
