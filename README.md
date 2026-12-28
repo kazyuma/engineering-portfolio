@@ -35,7 +35,7 @@ I bring an enterprise IT, infrastructure and identity management background to A
 | --- | --- | --- |
 | [Secure AI Agent Lab](https://github.com/kazyuma/secure-ai-agent-lab) | Typed AI-assisted workflows, least privilege, policy gates, human review and auditability | Original synthetic prototype; 32 deterministic tests passed |
 | NexusPanel | Interactive touchscreen dashboard, weather information and system telemetry | Working personal application; reproducible portfolio demo planned |
-| Infrastructure Intelligence | Health and storage reporting, backup verification, recovery readiness and evidence-driven alerts | Working personal reporting; sanitized demonstration planned |
+| [Infrastructure Intelligence](https://github.com/kazyuma/infrastructure-evidence-lab) | Health and storage reporting, backup evidence and recovery readiness | Original offline synthetic CLI; 11 deterministic tests passed |
 | Everrealm | Persistent roleplaying application, world state, interactive choices and regression testing | Working releases; spoiler-free portfolio demo planned |
 
 Read [selected case studies](CASE_STUDIES.md) for the motivation, engineering contribution, evidence, limitations and next milestones behind these projects. For the individual enterprise initiatives, see the professional engineering experience section above.
